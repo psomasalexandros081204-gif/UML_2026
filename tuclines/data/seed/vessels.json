@@ -1,0 +1,7670 @@
+[
+  {
+    "id": "KYD",
+    "name": "Κύδων",
+    "deckCapacity": 800,
+    "units": [
+      {
+        "id": "001",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "002",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "003",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "004",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "005",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "006",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "007",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "008",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "009",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "010",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "011",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "012",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "013",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "014",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "015",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "016",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "017",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "018",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "019",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "020",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "021",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "022",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "023",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "024",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "025",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "026",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "027",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "028",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "029",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "030",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "031",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "032",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "033",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "034",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "035",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "036",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "037",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "038",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "039",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "040",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "041",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "042",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "043",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "044",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "045",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "046",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "047",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "048",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "049",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "050",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "051",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "052",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "053",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "054",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "055",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "056",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "057",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "058",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "059",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "060",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "061",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "062",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "063",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "064",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "065",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "066",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "067",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "068",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "069",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "070",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "071",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "072",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "073",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "074",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "075",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "076",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "077",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "078",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "079",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "080",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "081",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "082",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "083",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "084",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "085",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "086",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "087",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "088",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "089",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "090",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "091",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "092",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "093",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "094",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "095",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "096",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "097",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "098",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "099",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "100",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "101",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "102",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "103",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "104",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "105",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "106",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "107",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "108",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "109",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "110",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "111",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "112",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "113",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "114",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "115",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "116",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "117",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "118",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "119",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "120",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "121",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "122",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "123",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "124",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "125",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "126",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "127",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "128",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "129",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "130",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "131",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "132",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "133",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "134",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "135",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "136",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "137",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "138",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "139",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "140",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "141",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "142",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "143",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "144",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "145",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "146",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "147",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "148",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "149",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "150",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "151",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "152",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "153",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "154",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "155",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "156",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "157",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "158",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "159",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "160",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "161",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "162",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "163",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "164",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "165",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "166",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "167",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "168",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "169",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "170",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "171",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "172",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "173",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "174",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "175",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "176",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "177",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "178",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "179",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "180",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "181",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "182",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "183",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "184",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "185",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "186",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "187",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "188",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "189",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "190",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "191",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "192",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "193",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "194",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "195",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "196",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "197",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "198",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "199",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "200",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "201",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "202",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "203",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "204",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "205",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "206",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "207",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "208",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "209",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "210",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "211",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "212",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "213",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "214",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "215",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "216",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "217",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "218",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "219",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "220",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "221",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "222",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "223",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "224",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "225",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "226",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "227",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "228",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "229",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "230",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "231",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "232",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "233",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "234",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "235",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "236",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "237",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "238",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "239",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "240",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "241",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "242",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "243",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "244",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "245",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "246",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "247",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "248",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "249",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "250",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "251",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "252",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "253",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "254",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "255",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "256",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "257",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "258",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "259",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "260",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "261",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "262",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "263",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "264",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "265",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "266",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "267",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "268",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "269",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "270",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "271",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "272",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "273",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "274",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "275",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "276",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "277",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "278",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "279",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "280",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "281",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "282",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "283",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "284",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "285",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "286",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "287",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "288",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "289",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "290",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "291",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "292",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "293",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "294",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "295",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "296",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "297",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "298",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "299",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "300",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "4001",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4002",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4003",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4004",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4005",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4006",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4007",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4008",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4009",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4010",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4011",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4012",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4013",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4014",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4015",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4016",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4017",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4018",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4019",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4020",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4021",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4022",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4023",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4024",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4025",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4026",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4027",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4028",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4029",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4030",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "2001",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2002",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2003",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2004",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2005",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2006",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2007",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2008",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2009",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2010",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      }
+    ],
+    "garage": {
+      "MOTORCYCLE": 60,
+      "CAR": 150,
+      "TRUCK": 25
+    }
+  },
+  {
+    "id": "ELY",
+    "name": "Ελύρος",
+    "deckCapacity": 550,
+    "units": [
+      {
+        "id": "001",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "002",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "003",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "004",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "005",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "006",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "007",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "008",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "009",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "010",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "011",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "012",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "013",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "014",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "015",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "016",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "017",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "018",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "019",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "020",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "021",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "022",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "023",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "024",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "025",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "026",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "027",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "028",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "029",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "030",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "031",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "032",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "033",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "034",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "035",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "036",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "037",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "038",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "039",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "040",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "041",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "042",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "043",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "044",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "045",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "046",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "047",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "048",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "049",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "050",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "051",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "052",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "053",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "054",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "055",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "056",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "057",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "058",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "059",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "060",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "061",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "062",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "063",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "064",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "065",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "066",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "067",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "068",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "069",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "070",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "071",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "072",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "073",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "074",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "075",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "076",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "077",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "078",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "079",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "080",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "081",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "082",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "083",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "084",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "085",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "086",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "087",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "088",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "089",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "090",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "091",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "092",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "093",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "094",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "095",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "096",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "097",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "098",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "099",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "100",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "101",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "102",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "103",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "104",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "105",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "106",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "107",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "108",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "109",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "110",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "111",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "112",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "113",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "114",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "115",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "116",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "117",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "118",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "119",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "120",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "121",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "122",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "123",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "124",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "125",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "126",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "127",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "128",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "129",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "130",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "131",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "132",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "133",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "134",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "135",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "136",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "137",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "138",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "139",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "140",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "141",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "142",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "143",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "144",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "145",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "146",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "147",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "148",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "149",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "150",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "151",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "152",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "153",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "154",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "155",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "156",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "157",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "158",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "159",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "160",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "161",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "162",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "163",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "164",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "165",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "166",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "167",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "168",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "169",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "170",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "171",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "172",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "173",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "174",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "175",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "176",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "177",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "178",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "179",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "180",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "181",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "182",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "183",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "184",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "185",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "186",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "187",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "188",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "189",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "190",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "191",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "192",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "193",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "194",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "195",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "196",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "197",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "198",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "199",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "200",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "201",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "202",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "203",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "204",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "205",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "206",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "207",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "208",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "209",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "210",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "211",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "212",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "213",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "214",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "215",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "216",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "217",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "218",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "219",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "220",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "221",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "222",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "223",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "224",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "225",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "226",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "227",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "228",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "229",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "230",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "231",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "232",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "233",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "234",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "235",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "236",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "237",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "238",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "239",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "240",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "241",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "242",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "243",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "244",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "245",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "246",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "247",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "248",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "249",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "250",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "4001",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4002",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4003",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4004",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4005",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4006",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4007",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4008",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4009",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4010",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4011",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4012",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4013",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4014",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "2001",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2002",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2003",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2004",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2005",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2006",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      }
+    ],
+    "garage": {
+      "MOTORCYCLE": 40,
+      "CAR": 100,
+      "TRUCK": 15
+    }
+  },
+  {
+    "id": "ARA",
+    "name": "Αράδαινα",
+    "deckCapacity": 0,
+    "units": [
+      {
+        "id": "001",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "002",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "003",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "004",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "005",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "006",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "007",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "008",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "009",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "010",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "011",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "012",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "013",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "014",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "015",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "016",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "017",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "018",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "019",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "020",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "021",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "022",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "023",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "024",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "025",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "026",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "027",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "028",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "029",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "030",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "031",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "032",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "033",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "034",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "035",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "036",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "037",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "038",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "039",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "040",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "041",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "042",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "043",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "044",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "045",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "046",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "047",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "048",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "049",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "050",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "051",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "052",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "053",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "054",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "055",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "056",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "057",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "058",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "059",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "060",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "061",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "062",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "063",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "064",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "065",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "066",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "067",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "068",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "069",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "070",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "071",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "072",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "073",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "074",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "075",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "076",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "077",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "078",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "079",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "080",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "081",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "082",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "083",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "084",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "085",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "086",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "087",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "088",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "089",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "090",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "091",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "092",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "093",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "094",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "095",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "096",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "097",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "098",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "099",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "100",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "101",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "102",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "103",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "104",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "105",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "106",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "107",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "108",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "109",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "110",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "111",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "112",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "113",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "114",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "115",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "116",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "117",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "118",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "119",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "120",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "121",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "122",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "123",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "124",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "125",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "126",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "127",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "128",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "129",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "130",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "131",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "132",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "133",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "134",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "135",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "136",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "137",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "138",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "139",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "140",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "141",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "142",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "143",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "144",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "145",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "146",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "147",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "148",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "149",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "150",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "151",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "152",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "153",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "154",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "155",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "156",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "157",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "158",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "159",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "160",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "161",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "162",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "163",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "164",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "165",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "166",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "167",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "168",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "169",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "170",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "171",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "172",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "173",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "174",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "175",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "176",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "177",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "178",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "179",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "180",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "181",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "182",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "183",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "184",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "185",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "186",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "187",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "188",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "189",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "190",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "191",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "192",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "193",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "194",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "195",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "196",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "197",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "198",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "199",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "200",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "201",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "202",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "203",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "204",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "205",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "206",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "207",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "208",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "209",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "210",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "211",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "212",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "213",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "214",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "215",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "216",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "217",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "218",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "219",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "220",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "221",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "222",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "223",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "224",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "225",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "226",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "227",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "228",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "229",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "230",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "231",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "232",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "233",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "234",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "235",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "236",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "237",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "238",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "239",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "240",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "241",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "242",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "243",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "244",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "245",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "246",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "247",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "248",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "249",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "250",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "251",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "252",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "253",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "254",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "255",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "256",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "257",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "258",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "259",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "260",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "261",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "262",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "263",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "264",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "265",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "266",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "267",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "268",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "269",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "270",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "271",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "272",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "273",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "274",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "275",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "276",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "277",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "278",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "279",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "280",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "281",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "282",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "283",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "284",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "285",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "286",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "287",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "288",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "289",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "290",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "291",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "292",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "293",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "294",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "295",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "296",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "297",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "298",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "299",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "300",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "301",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "302",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "303",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "304",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "305",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "306",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "307",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "308",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "309",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "310",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "311",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "312",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "313",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "314",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "315",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "316",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "317",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "318",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "319",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "320",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "321",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "322",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "323",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "324",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "325",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "326",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "327",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "328",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "329",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "330",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "331",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "332",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "333",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "334",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "335",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "336",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "337",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "338",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "339",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "340",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "341",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "342",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "343",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "344",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "345",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "346",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "347",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "348",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "349",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "350",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "351",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "352",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "353",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "354",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "355",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "356",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "357",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "358",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "359",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "360",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "361",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "362",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "363",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "364",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "365",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "366",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "367",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "368",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "369",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "370",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "371",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "372",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "373",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "374",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "375",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "376",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "377",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "378",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "379",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "380",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "381",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "382",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "383",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "384",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "385",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "386",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "387",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "388",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "389",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "390",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "391",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "392",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "393",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "394",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "395",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "396",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "397",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "398",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "399",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "400",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "401",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "402",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "403",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "404",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "405",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "406",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "407",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "408",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "409",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "410",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "411",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "412",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "413",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "414",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "415",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "416",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "417",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "418",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "419",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "420",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "421",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "422",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "423",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "424",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "425",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "426",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "427",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "428",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "429",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "430",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "431",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "432",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "433",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "434",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "435",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "436",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "437",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "438",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "439",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "440",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "441",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "442",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "443",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "444",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "445",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "446",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "447",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "448",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "449",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "450",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      }
+    ],
+    "garage": {
+      "MOTORCYCLE": 30,
+      "CAR": 60,
+      "TRUCK": 0
+    }
+  },
+  {
+    "id": "ITA",
+    "name": "Ίτανος",
+    "deckCapacity": 450,
+    "units": [
+      {
+        "id": "001",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "002",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "003",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "004",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "005",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "006",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "007",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "008",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "009",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "010",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "011",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "012",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "013",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "014",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "015",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "016",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "017",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "018",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "019",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "020",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": true
+      },
+      {
+        "id": "021",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "022",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "023",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "024",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "025",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "026",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "027",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "028",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "029",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "030",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "031",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "032",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "033",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "034",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "035",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "036",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "037",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "038",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "039",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "040",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "041",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "042",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "043",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "044",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "045",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "046",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "047",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "048",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "049",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "050",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "051",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "052",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "053",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "054",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "055",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "056",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "057",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "058",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "059",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "060",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "061",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "062",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "063",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "064",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "065",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "066",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "067",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "068",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "069",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "070",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "071",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "072",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "073",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "074",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "075",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "076",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "077",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "078",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "079",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "080",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "081",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "082",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "083",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "084",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "085",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "086",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "087",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "088",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "089",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "090",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "091",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "092",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "093",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "094",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "095",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "096",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "097",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "098",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "099",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "100",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "101",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "102",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "103",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "104",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "105",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "106",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "107",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "108",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "109",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "110",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "111",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "112",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "113",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "114",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "115",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "116",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "117",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "118",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "119",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "120",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "121",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "122",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "123",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "124",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "125",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "126",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "127",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "128",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "129",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "130",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "131",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "132",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "133",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "134",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "135",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "136",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "137",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "138",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "139",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "140",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "141",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "142",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "143",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "144",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "145",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "146",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "147",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "148",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "149",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "150",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "151",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "152",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "153",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "154",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "155",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "156",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "157",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "158",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "159",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "160",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "161",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "162",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "163",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "164",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "165",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "166",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "167",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "168",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "169",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "170",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "171",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "172",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "173",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "174",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "175",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "176",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "177",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "178",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "179",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "180",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "181",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "182",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "183",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "184",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "185",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "186",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "187",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "188",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "189",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "190",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "191",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "192",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "193",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "194",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "195",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "196",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "197",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "198",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "199",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "200",
+        "category": "NUMBERED_SEAT",
+        "berths": 1,
+        "nearElevator": false
+      },
+      {
+        "id": "4001",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4002",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": true
+      },
+      {
+        "id": "4003",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4004",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4005",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "4006",
+        "category": "CABIN",
+        "berths": 4,
+        "nearElevator": false
+      },
+      {
+        "id": "2001",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2002",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": true
+      },
+      {
+        "id": "2003",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      },
+      {
+        "id": "2004",
+        "category": "CABIN",
+        "berths": 2,
+        "nearElevator": false
+      }
+    ],
+    "garage": {
+      "MOTORCYCLE": 30,
+      "CAR": 70,
+      "TRUCK": 10
+    }
+  }
+]

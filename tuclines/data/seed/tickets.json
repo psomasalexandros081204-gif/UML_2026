@@ -1,0 +1,90 @@
+[
+  {
+    "id": "TK-000001",
+    "bookingId": "BK-000001",
+    "passengerId": "BK-000001-P1",
+    "amount": 44.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000002",
+    "bookingId": "BK-000001",
+    "passengerId": "BK-000001-P2",
+    "amount": 22.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000003",
+    "bookingId": "BK-000002",
+    "passengerId": "BK-000002-P1",
+    "amount": 21.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000004",
+    "bookingId": "BK-000002",
+    "passengerId": "BK-000002-P2",
+    "amount": 42.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000005",
+    "bookingId": "BK-000002",
+    "vehicleId": "BK-000002-V1",
+    "amount": 80.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000006",
+    "bookingId": "BK-000003",
+    "passengerId": "BK-000003-P1",
+    "amount": 24.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000007",
+    "bookingId": "BK-000003",
+    "vehicleId": "BK-000003-V1",
+    "amount": 75.00,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000008",
+    "bookingId": "BK-000004",
+    "passengerId": "BK-000004-P1",
+    "amount": 22.31,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000009",
+    "bookingId": "BK-000004",
+    "passengerId": "BK-000004-P2",
+    "amount": 22.31,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000010",
+    "bookingId": "BK-000004",
+    "passengerId": "BK-000004-P3",
+    "amount": 22.31,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TK-000011",
+    "bookingId": "BK-000004",
+    "passengerId": "BK-000004-P4",
+    "amount": 0.01,
+    "status": "VALID",
+    "issuedAt": "2026-11-25T10:00"
+  }
+]

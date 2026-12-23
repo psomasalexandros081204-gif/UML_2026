@@ -1,0 +1,11 @@
+{
+  "_comment": "Σενάριο παρόχων πληρωμών. declinedCardTokens: κάρτες που απορρίπτονται πάντα. *OfflineHours: ώρες προσομοίωσης που ο πάροχος δεν απαντά.",
+  "declinedCardTokens": [
+    "tok_card_declined"
+  ],
+  "rejectedIrisMobiles": [],
+  "cardOfflineHours": [],
+  "irisOfflineHours": [
+    "2026-12-01T12:00"
+  ]
+}

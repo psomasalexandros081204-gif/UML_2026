@@ -1,0 +1,29 @@
+[
+  {
+    "id": "AEGH",
+    "name": "Aegean Holidays Α.Ε.",
+    "commissionRate": 0.0800,
+    "wallet": {
+      "creditLimit": 10000.00,
+      "owed": 0
+    }
+  },
+  {
+    "id": "MINT",
+    "name": "Minoan Travel Α.Ε.",
+    "commissionRate": 0.1000,
+    "wallet": {
+      "creditLimit": 20000.00,
+      "owed": 0
+    }
+  },
+  {
+    "id": "KYDT",
+    "name": "Kydon Tours Ο.Ε.",
+    "commissionRate": 0.0800,
+    "wallet": {
+      "creditLimit": 2500.00,
+      "owed": 0
+    }
+  }
+]

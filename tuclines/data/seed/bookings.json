@@ -1,0 +1,239 @@
+[
+  {
+    "id": "BK-000001",
+    "sailingId": "T203-20261201",
+    "source": "CUSTOMER",
+    "customerId": "C-003",
+    "passengers": [
+      {
+        "id": "BK-000001-P1",
+        "fullName": "Ελένη Κωνσταντίνου",
+        "age": 35,
+        "discount": "NONE",
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      },
+      {
+        "id": "BK-000001-P2",
+        "fullName": "Σοφία Κωνσταντίνου",
+        "age": 8,
+        "discount": "NONE",
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "002",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      }
+    ],
+    "vehicles": [],
+    "allocations": [
+      {
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "quantity": 1
+      },
+      {
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "002",
+        "quantity": 1
+      }
+    ],
+    "status": "ISSUED",
+    "createdAt": "2026-11-25T10:00",
+    "expiresAt": "2026-11-25T11:00",
+    "totalAmount": 66.00,
+    "paymentMethodId": "PM-004",
+    "itemPrices": {
+      "BK-000001-P1": 44.00,
+      "BK-000001-P2": 22.00
+    },
+    "agencyLines": []
+  },
+  {
+    "id": "BK-000002",
+    "sailingId": "T103-20261202",
+    "source": "CUSTOMER",
+    "customerId": "C-001",
+    "passengers": [
+      {
+        "id": "BK-000002-P1",
+        "fullName": "Μαρία Παπαδάκη",
+        "age": 22,
+        "discount": "STUDENT",
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      },
+      {
+        "id": "BK-000002-P2",
+        "fullName": "Ανδρέας Παπαδάκης",
+        "age": 54,
+        "discount": "NONE",
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "002",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "BK-000002-V1",
+        "type": "CAR",
+        "plate": "ΧΝΙ-4521"
+      }
+    ],
+    "allocations": [
+      {
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "quantity": 1
+      },
+      {
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "002",
+        "quantity": 1
+      },
+      {
+        "vehicleType": "CAR",
+        "quantity": 1
+      }
+    ],
+    "status": "ISSUED",
+    "createdAt": "2026-11-25T10:00",
+    "expiresAt": "2026-11-25T11:00",
+    "totalAmount": 143.00,
+    "paymentMethodId": "PM-001",
+    "itemPrices": {
+      "BK-000002-P1": 21.00,
+      "BK-000002-P2": 42.00,
+      "BK-000002-V1": 80.00
+    },
+    "agencyLines": []
+  },
+  {
+    "id": "BK-000003",
+    "sailingId": "T401-20261203",
+    "source": "CUSTOMER",
+    "customerId": "C-002",
+    "passengers": [
+      {
+        "id": "BK-000003-P1",
+        "fullName": "Γιώργος Νικολάου",
+        "age": 41,
+        "discount": "ISLAND_RESIDENT",
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "BK-000003-V1",
+        "type": "CAR",
+        "plate": "ΗΡΚ-1188"
+      }
+    ],
+    "allocations": [
+      {
+        "seatCategory": "NUMBERED_SEAT",
+        "unitId": "001",
+        "quantity": 1
+      },
+      {
+        "vehicleType": "CAR",
+        "quantity": 1
+      }
+    ],
+    "status": "ISSUED",
+    "createdAt": "2026-11-25T10:00",
+    "expiresAt": "2026-11-25T11:00",
+    "totalAmount": 99.00,
+    "paymentMethodId": "PM-003",
+    "itemPrices": {
+      "BK-000003-P1": 24.00,
+      "BK-000003-V1": 75.00
+    },
+    "agencyLines": []
+  },
+  {
+    "id": "BK-000004",
+    "sailingId": "T104-20261209",
+    "source": "CUSTOMER",
+    "customerId": "C-004",
+    "passengers": [
+      {
+        "id": "BK-000004-P1",
+        "fullName": "Νίκος Σταυρόπουλος",
+        "age": 45,
+        "discount": "LARGE_FAMILY",
+        "seatCategory": "CABIN",
+        "unitId": "4001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      },
+      {
+        "id": "BK-000004-P2",
+        "fullName": "Άννα Σταυροπούλου",
+        "age": 43,
+        "discount": "LARGE_FAMILY",
+        "seatCategory": "CABIN",
+        "unitId": "4001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      },
+      {
+        "id": "BK-000004-P3",
+        "fullName": "Γιάννης Σταυρόπουλος",
+        "age": 12,
+        "discount": "LARGE_FAMILY",
+        "seatCategory": "CABIN",
+        "unitId": "4001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      },
+      {
+        "id": "BK-000004-P4",
+        "fullName": "Μαρίνα Σταυροπούλου",
+        "age": 1,
+        "discount": "NONE",
+        "seatCategory": "CABIN",
+        "unitId": "4001",
+        "checkedIn": false,
+        "placeholder": false,
+        "noSeat": false
+      }
+    ],
+    "vehicles": [],
+    "allocations": [
+      {
+        "seatCategory": "CABIN",
+        "unitId": "4001",
+        "quantity": 1
+      }
+    ],
+    "status": "ISSUED",
+    "createdAt": "2026-11-25T10:00",
+    "expiresAt": "2026-11-25T11:00",
+    "promoCode": "FAMILY15",
+    "totalAmount": 66.94,
+    "paymentMethodId": "PM-005",
+    "itemPrices": {
+      "BK-000004-P1": 22.31,
+      "BK-000004-P2": 22.31,
+      "BK-000004-P3": 22.31,
+      "BK-000004-P4": 0.01
+    },
+    "agencyLines": []
+  }
+]

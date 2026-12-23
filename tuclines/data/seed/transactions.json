@@ -1,0 +1,54 @@
+[
+  {
+    "id": "TX-000001",
+    "type": "CHARGE",
+    "status": "SUCCESS",
+    "amount": 66.00,
+    "bookingId": "BK-000001",
+    "customerId": "C-003",
+    "paymentMethodId": "PM-004",
+    "gatewayRef": "IRIS000001",
+    "attempts": 1,
+    "createdAt": "2026-11-25T10:00",
+    "updatedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TX-000002",
+    "type": "CHARGE",
+    "status": "SUCCESS",
+    "amount": 143.00,
+    "bookingId": "BK-000002",
+    "customerId": "C-001",
+    "paymentMethodId": "PM-001",
+    "gatewayRef": "AUTH000001",
+    "attempts": 1,
+    "createdAt": "2026-11-25T10:00",
+    "updatedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TX-000003",
+    "type": "CHARGE",
+    "status": "SUCCESS",
+    "amount": 99.00,
+    "bookingId": "BK-000003",
+    "customerId": "C-002",
+    "paymentMethodId": "PM-003",
+    "gatewayRef": "AUTH000002",
+    "attempts": 1,
+    "createdAt": "2026-11-25T10:00",
+    "updatedAt": "2026-11-25T10:00"
+  },
+  {
+    "id": "TX-000004",
+    "type": "CHARGE",
+    "status": "SUCCESS",
+    "amount": 66.94,
+    "bookingId": "BK-000004",
+    "customerId": "C-004",
+    "paymentMethodId": "PM-005",
+    "gatewayRef": "AUTH000003",
+    "attempts": 1,
+    "createdAt": "2026-11-25T10:00",
+    "updatedAt": "2026-11-25T10:00"
+  }
+]

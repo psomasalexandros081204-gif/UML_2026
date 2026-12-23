@@ -1,0 +1,9 @@
+target/
+build/
+data/runtime/
+config.properties
+*.iml
+.idea/
+.vscode/
+.DS_Store
+data/mock-dump/

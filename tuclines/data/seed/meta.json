@@ -1,0 +1,15 @@
+{
+  "counters": {
+    "BK": 4,
+    "NT": 8,
+    "OUT": 4,
+    "SE": 4,
+    "TK": 11,
+    "TX": 4
+  },
+  "meta": {
+    "fetch.agency.last": "2026-11-30T23:00",
+    "fetch.weather.last": "2026-11-30T23:00",
+    "simulation.clock": "2026-11-30T23:00"
+  }
+}

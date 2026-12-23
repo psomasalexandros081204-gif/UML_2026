@@ -1,0 +1,17 @@
+#!/bin/sh
+# Maven Wrapper (απλοποιημένο): κατεβάζει το Maven την πρώτη φορά στο ~/.m2/wrapper και μετά το χρησιμοποιεί.
+# Χρήση: ./mvnw test   ή   ./mvnw compile exec:java
+set -e
+MAVEN_VERSION=3.9.11
+WRAPPER_HOME="$HOME/.m2/wrapper/dists/apache-maven-$MAVEN_VERSION"
+MAVEN_HOME="$WRAPPER_HOME/apache-maven-$MAVEN_VERSION"
+REPO="${MVNW_REPOURL:-https://repo.maven.apache.org/maven2}"
+URL="$REPO/org/apache/maven/apache-maven/$MAVEN_VERSION/apache-maven-$MAVEN_VERSION-bin.zip"
+if [ ! -x "$MAVEN_HOME/bin/mvn" ]; then
+  echo "Downloading Apache Maven $MAVEN_VERSION ..."
+  mkdir -p "$WRAPPER_HOME"
+  if command -v curl >/dev/null 2>&1; then curl -fsSL -o "$WRAPPER_HOME/maven.zip" "$URL"
+  else wget -q -O "$WRAPPER_HOME/maven.zip" "$URL"; fi
+  (cd "$WRAPPER_HOME" && unzip -q -o maven.zip && rm -f maven.zip)
+fi
+exec "$MAVEN_HOME/bin/mvn" "$@"

@@ -1,0 +1,12 @@
+# Αντιγράψτε σε config.properties (δεν ανεβαίνει στο Git) και συμπληρώστε.
+# Κλειδί της ομάδας για τις υπηρεσίες του μαθήματος (κεφαλίδα X-Api-Key)
+services.apiKey=
+# Κενό = ο κοινός διακομιστής του μαθήματος (MockServerClient.DEFAULT_URL)
+services.baseUrl=
+# Μέγιστη αναμονή ανά κλήση (δευτερόλεπτα) και προσπάθειες ανά κλήση
+services.timeoutSeconds=5
+services.maxAttempts=3
+# true = προσομοιωμένες υπηρεσίες από το data/scenarios (χωρίς δίκτυο)· false = διακομιστής του μαθήματος
+services.simulated=true
+# Πάροχος καιρού όταν services.simulated=false: meteo (MeteoSub Pro, JSON) ή hnms (ΕΜΥ, XML)
+services.weatherProvider=meteo
